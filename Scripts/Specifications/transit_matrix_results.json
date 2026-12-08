@@ -1,0 +1,16 @@
+{
+  "type": "EXTENDED_TRANSIT_MATRIX_RESULTS",
+  "total_travel_time": null,
+  "actual_first_waiting_times": null,
+  "actual_total_waiting_times": null,
+  "by_mode_subset": {
+    "modes": [
+      "b",
+      "a",
+      "p"
+    ],
+    "actual_in_vehicle_times": null,
+    "actual_aux_transit_times": null,
+    "avg_boardings": null
+  }
+}

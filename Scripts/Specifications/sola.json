@@ -1,0 +1,30 @@
+{
+  "type": "SOLA_TRAFFIC_ASSIGNMENT",
+  "background_traffic": {
+    "link_component": null,
+    "turn_component": null,
+    "add_transit_vehicles": true
+  },
+  "classes": [
+    {
+      "mode": "c",
+      "demand": null,
+      "results": {
+        "od_travel_times": {
+          "shortest_paths": null
+        }
+      }
+    }
+  ],
+  "performance_settings": {
+    "number_of_processors": 8,
+    "network_acceleration": false,
+    "u_turns_allowed": false
+  },
+  "stopping_criteria": {
+    "max_iterations": 300,
+    "relative_gap": 0.0001,
+    "best_relative_gap": 0.01,
+    "normalized_gap": 0.001
+  }
+}
