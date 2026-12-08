@@ -2,6 +2,18 @@
 
 This project integrates Python mode choice with OpenPaths EMME network assignment using the Winnipeg demonstration and teaching network. It covers network reconstruction, baseline assignment analysis, and automated scenario evaluation through the EMME Python API.
 
+## Project Overview
+
+[Download the three-page technical portfolio (PDF)](docs/Vahed_Barzegari_Python_EMME_Portfolio_Final.pdf?raw=true)
+
+[![Page 1. Winnipeg’s multimodal network, with road congestion and transit passenger flows](docs/images/portfolio-page-01.png)](docs/images/portfolio-page-01.png)
+
+Basemap credits [© MapTiler](https://www.maptiler.com/copyright/) and [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
+[![Page 2. Python–EMME workflow, mode choice model, and supply–demand convergence](docs/images/portfolio-page-02.png)](docs/images/portfolio-page-02.png)
+
+[![Page 3. Targeted transit frequency evaluation and the ridership–service trade-off](docs/images/portfolio-page-03.png)](docs/images/portfolio-page-03.png)
+
 ## Modeling framework
 
 For each origin–destination (OD) pair, total person-trip demand is fixed. An aggregate binary Logit model uses the difference between transit generalized impedance and auto travel time, along with zonal car ownership, parking, housing, and employment. Origin occupancy converts predicted auto person trips to vehicle demand. Intrazonal demand is held fixed.
